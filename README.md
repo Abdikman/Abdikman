@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Welcome to my Github Portfolio
 
-<!--
-**Abdikman/Abdikman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me ✌️
+I'm an aspiring developer passionate learning new technologies and building projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech & Tools
+
+![Static Badge](https://img.shields.io/badge/python-blue) ![Static Badge](https://img.shields.io/badge/php%2Flaravel-purple) ![Static Badge](https://img.shields.io/badge/GO-blue) <br>
+![Static Badge](https://img.shields.io/badge/HTML-orange) ![Static Badge](https://img.shields.io/badge/CSS-blue) <br>
+![Static Badge](https://img.shields.io/badge/Docker-blue)
+
